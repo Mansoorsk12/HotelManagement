@@ -13,7 +13,7 @@ export default function Login() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  if (user) return <Navigate to="/rooms" replace />;
+    if (user) return <Navigate to="/dashboard" replace />;
 
   const handleChange = (e) =>
     setForm({ ...form, [e.target.name]: e.target.value });

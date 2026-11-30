@@ -1,9 +1,11 @@
 import { NavLink, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "motion/react";
-import { BedDouble, Users, CalendarCheck, LogOut, Hotel, X } from "lucide-react";
+
 import useAuth from "../hooks/useAuth";
+import { BedDouble, Users, CalendarCheck, LogOut, Hotel, X, LayoutDashboard } from "lucide-react";
 
 const links = [
+  { to: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { to: "/rooms", label: "Rooms", icon: BedDouble },
   { to: "/customers", label: "Customers", icon: Users },
   { to: "/bookings", label: "Bookings", icon: CalendarCheck },

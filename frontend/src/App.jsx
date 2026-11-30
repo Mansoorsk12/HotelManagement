@@ -7,6 +7,7 @@ import Rooms from "./pages/admin/Rooms";
 import Customers from "./pages/admin/Customers";
 import Bookings from "./pages/admin/Bookings";
 import UiTest from "./pages/UiTest";
+import Dashboard from "./pages/admin/Dashboard";
 
 export default function App() {
   return (
@@ -21,13 +22,14 @@ export default function App() {
           </ProtectedRoute>
         }
       >
+        <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/rooms" element={<Rooms />} />
         <Route path="/customers" element={<Customers />} />
         <Route path="/bookings" element={<Bookings />} />
         <Route path="/ui-test" element={<UiTest />} />
       </Route>
 
-      <Route path="*" element={<Navigate to="/rooms" replace />} />
+      <Route path="*" element={<Navigate to="/dashboard" replace />} />
     </Routes>
   );
 }
