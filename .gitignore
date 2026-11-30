@@ -13,3 +13,4 @@ dist/
 # Secrets
 .env
 application-local.properties
+local-secrets.ps1
