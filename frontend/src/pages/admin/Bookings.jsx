@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getBookings, createBooking, cancelBooking } from "../../services/bookingService";
-import { getCustomers } from "../../services/CustomerService";
+import { getCustomers } from "../../services/customerService";
 import { getRooms } from "../../services/roomService";
 
 const emptyForm = { customerId: "", roomId: "", checkInDate: "", checkOutDate: "" };
