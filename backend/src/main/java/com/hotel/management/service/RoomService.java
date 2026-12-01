@@ -4,6 +4,8 @@ import com.hotel.management.entity.Room;
 import com.hotel.management.exception.ResourceNotFoundException;
 import com.hotel.management.repository.RoomRepository;
 import org.springframework.stereotype.Service;
+import com.hotel.management.exception.BadRequestException;
+import java.time.LocalDate;
 
 import java.util.List;
 
@@ -40,5 +42,11 @@ public class RoomService {
 
     public void deleteRoom(Long id) {
         roomRepository.delete(getRoomById(id));
+    }
+        public List<Room> getAvailableRooms(LocalDate checkIn, LocalDate checkOut) {
+        if (!checkOut.isAfter(checkIn)) {
+            throw new BadRequestException("Check-out date must be after check-in date");
+        }
+        return roomRepository.findAvailable(checkIn, checkOut);
     }
 }

@@ -6,6 +6,7 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
 import java.time.LocalDate;
+import java.util.List;
 
 public interface BookingRepository extends JpaRepository<Booking, Long> {
 
@@ -19,4 +20,6 @@ public interface BookingRepository extends JpaRepository<Booking, Long> {
     long countOverlapping(@Param("roomId") Long roomId,
                           @Param("checkIn") LocalDate checkIn,
                           @Param("checkOut") LocalDate checkOut);
+
+    List<Booking> findByCustomerIdOrderByIdDesc(Long customerId);
 }

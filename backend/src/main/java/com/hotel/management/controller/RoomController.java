@@ -5,6 +5,8 @@ import com.hotel.management.service.RoomService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.format.annotation.DateTimeFormat;
+import java.time.LocalDate;
 
 import java.util.List;
 
@@ -21,6 +23,12 @@ public class RoomController {
     @GetMapping
     public List<Room> getAllRooms() {
         return roomService.getAllRooms();
+    }
+        @GetMapping("/available")
+    public List<Room> getAvailableRooms(
+            @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate checkIn,
+            @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate checkOut) {
+        return roomService.getAvailableRooms(checkIn, checkOut);
     }
 
     @GetMapping("/{id}")
