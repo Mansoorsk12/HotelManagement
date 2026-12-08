@@ -90,7 +90,7 @@ HotelManagement/
 
 ## 👨‍💻 Author
 
-**Shaik Mansoor Sadhik**
+**Mansoor Sadhik**
 
 - GitHub: [@Mansoorsk12](https://github.com/Mansoorsk12)
 
