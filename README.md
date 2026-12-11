@@ -22,6 +22,8 @@ The project focuses on applying Java fundamentals and OOP concepts to solve real
 - Object-Oriented Programming (OOP)
 - Java Classes and Objects
 - Exception Handling (where implemented)
+- Springboot
+- 
 
 ## 📂 Project Structure
 
